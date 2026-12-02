@@ -1,0 +1,49 @@
+    1  ls -la
+    2  cat README.md
+    3  echo "Debora Cruz Monteiro" > identificacao.txt
+    4  echo "140567" >> identificacao.txt
+    5  cat identificacao.txt
+    6  git status
+    7  git add identificacao.txt
+    8  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    9  git push
+   10  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ echo "Debora Cruz Monteiro" > identificacao.txt
+   11  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ echo "140567" >> identificacao.txt
+   12  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ cat identificacao.txt
+   13  Debora Cruz Monteiro
+   14  140567
+   15  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ git status
+   16  On branch main
+   17  Your branch is up to date with 'origin/main'.
+   18  Untracked files:
+   19  nothing added to commit but untracked files present (use "git add" to track)
+   20  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ git add identificacao.txt
+   21  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+   22  [main 1bf0aee] Tarefa 1: adiciona o ficheiro de identificação
+   23  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ git push
+   24  Enumerating objects: 4, done.
+   25  Counting objects: 100% (4/4), done.
+   26  Delta compression using up to 2 threads
+   27  Compressing objects: 100% (2/2), done.
+   28  Writing objects: 100% (3/3), 336 bytes | 336.00 KiB/s, done.
+   29  Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+   30  To https://github.com/cmdebora/LABINFO-04-26-27
+   31  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ echo "140567" >> identificacao.txt
+   32  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ cat identificacao.txt
+   33  Debora Cruz Monteiro
+   34  140567
+   35  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ git status
+   36  On branch main
+   37  Your branch is up to date with 'origin/main'.
+   38  Untracked files:
+   39  nothing added to commit but untracked files present (use "git add" to track)
+   40  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ git add identificacao.txt
+   41  @cmdebora ➜ /workspaces/LABINFO-04-26-27 (main) $ git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+   42  [main 1bf0aee] Tarefa 1: adiciona o ficheiro de identificação
+   43  mkdir js css
+   44  cd js
+   45  echo //ficheiro de script > script.js
+   46  touch ../css/style.css
+   47  cd ..
+   48  pwd
+   49  history > cmdsTarefa2.txt
